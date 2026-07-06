@@ -1,0 +1,106 @@
+{
+  "wheels": [
+    {
+      "id": "main",
+      "name": "Ăn gìiiii",
+      "entries": [
+        {
+          "id": "main-a",
+          "label": "Cơm",
+          "nextWheelId": "wheel-a",
+          "cheat": false
+        },
+        {
+          "id": "main-b",
+          "label": "Mì",
+          "nextWheelId": "wheel-b",
+          "cheat": true
+        }
+      ]
+    },
+    {
+      "id": "wheel-a",
+      "name": "cơm :V",
+      "entries": [
+        {
+          "id": "a-1",
+          "label": "Option A1",
+          "nextWheelId": null,
+          "cheat": false
+        },
+        {
+          "id": "a-2",
+          "label": "Option A2",
+          "nextWheelId": null,
+          "cheat": false
+        },
+        {
+          "id": "a-3",
+          "label": "Deep choice",
+          "nextWheelId": "bonus",
+          "cheat": false
+        }
+      ]
+    },
+    {
+      "id": "wheel-b",
+      "name": "Mì quài",
+      "entries": [
+        {
+          "id": "b-1",
+          "label": "Mì ý",
+          "nextWheelId": null,
+          "cheat": false
+        },
+        {
+          "id": "b-2",
+          "label": "Udon",
+          "nextWheelId": null,
+          "cheat": false
+        },
+        {
+          "id": "b-3",
+          "label": "Ramen",
+          "nextWheelId": null,
+          "cheat": false
+        },
+        {
+          "id": "entry-aac65a87",
+          "label": "Mì gói",
+          "nextWheelId": null,
+          "cheat": false
+        },
+        {
+          "id": "entry-fb44121b",
+          "label": "Mì tàu",
+          "nextWheelId": null,
+          "cheat": false
+        },
+        {
+          "id": "entry-fc1455a8",
+          "label": "Mì kay",
+          "nextWheelId": null,
+          "cheat": false
+        }
+      ]
+    },
+    {
+      "id": "bonus",
+      "name": "Bonus",
+      "entries": [
+        {
+          "id": "bonus-1",
+          "label": "Có ăn vặt",
+          "nextWheelId": null,
+          "cheat": false
+        },
+        {
+          "id": "bonus-2",
+          "label": "không cho ăn vặt",
+          "nextWheelId": null,
+          "cheat": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Layered Random Wheel</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23176f79'/%3E%3Cpath d='M32 2a30 30 0 0 1 26 15L32 32Z' fill='%23f0b35b'/%3E%3Cpath d='M58 17a30 30 0 0 1 0 30L32 32Z' fill='%23dc5f49'/%3E%3Ccircle cx='32' cy='32' r='8' fill='white'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="app-shell run-shell">
+      <aside class="sidebar" aria-label="Wheel result">
+        <div class="brand-row">
+          <div class="brand-mark" aria-hidden="true">W</div>
+          <div>
+            <h1>Layered Wheel</h1>
+            <p>Saved result mode.</p>
+          </div>
+        </div>
+
+        <section class="panel" aria-labelledby="flow-heading">
+          <div class="panel-heading">
+            <h2 id="flow-heading">Result Flow</h2>
+          </div>
+          <div class="path-stack" id="pathStack"></div>
+        </section>
+
+        <section class="panel" aria-labelledby="status-heading">
+          <div class="panel-heading">
+            <h2 id="status-heading">Output</h2>
+          </div>
+          <div class="status-card" id="outputStatus">Checking output.json...</div>
+        </section>
+      </aside>
+
+      <main class="stage run-stage">
+        <section class="wheel-stage" id="wheelStage" aria-label="Random wheel">
+          <div class="stage-topbar">
+            <div>
+              <p class="eyebrow">Current wheel</p>
+              <h2 id="currentWheelName">Loading</h2>
+            </div>
+            <div class="result-pill" id="latestResult">Ready</div>
+          </div>
+
+          <div class="wheel-wrap">
+            <canvas id="wheelCanvas" width="760" height="760" aria-label="Wheel preview"></canvas>
+            <div class="pointer" aria-hidden="true"></div>
+            <button class="spin-button" id="spinButton" type="button">
+              <span class="spin-icon" aria-hidden="true"></span>
+              <span id="spinButtonLabel">Spin</span>
+            </button>
+          </div>
+
+          <div class="final-result" id="finalResultPanel" aria-live="polite">
+            <div class="celebration" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="burst" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <p class="eyebrow">Final result</p>
+            <h2 id="finalResultText">Ready</h2>
+            <p id="finalResultMeta"></p>
+            <button class="secondary-button bonus-button" id="bonusButton" type="button">Bonus wheel?</button>
+          </div>
+
+          <div class="action-row">
+            <p class="helper-text" id="runHint">The saved output is reused until output.json is deleted.</p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/run.js"></script>
+  </body>
+</html>
